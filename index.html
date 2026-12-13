@@ -3,62 +3,127 @@
 <head>
 <meta charset="utf-8">
 <title>PK Technologies</title>
-<meta name="claude:search" content="Draft one-page website for PK Technologies, offering simple websites and content to small business owners. Mobile-first layout with services, steps and common questions.">
+<meta name="claude:search" content="Draft one-page website for PK Technologies, offering simple websites and content to small business owners. Illustrated shopfront, sample phone designs, services, steps and common questions.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{--bg:#fbf8f2;--ink:#1d2430;--mute:#5a6272;--card:#fff;--line:#e6dfd1;--accent:#0d6b55;--on:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#12161d;--ink:#eef0f3;--mute:#a9b0bd;--card:#1b212b;--line:#2c3441;--accent:#5fd0b0;--on:#08231b}}
+:root{--bg:#fff;--soft:#eef2fc;--ink:#14181f;--mute:#4d5566;--blue:#17308f;--sun:#f2a900;--go:#12805c;--line:#d8deed}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1320;--soft:#171d30;--ink:#f1f3f9;--mute:#b4bbce;--line:#2b3450}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,"Noto Sans","Noto Sans Devanagari",sans-serif}
-main,header,footer{max-width:880px;margin:0 auto;padding:0 20px}
-section{padding:40px 0;border-top:1px solid var(--line)}
-h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.15;margin:.3em 0}h2{font-size:1.6rem;margin-top:0}
-p{margin:.5em 0}.mute{color:var(--mute)}
-.btn{display:inline-block;background:var(--accent);color:var(--on);padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:600}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.wrap{max-width:1080px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{line-height:1.15;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(2.5rem,7vw,4.4rem);font-weight:850;letter-spacing:-.025em}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;letter-spacing:-.015em}
+h3{font-size:1.2rem}p{margin:.5em 0;max-width:62ch}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.note{background:var(--sun);color:#14181f;text-align:center;font-size:.9rem;padding:6px 12px}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;gap:6px;align-items:center;font-weight:800}
+.logo b{background:var(--blue);color:#fff;border-radius:8px;padding:2px 9px}
+.btn{display:inline-block;background:var(--go);color:#fff;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700}
+.btn.small{padding:7px 16px;font-size:.95rem}
+.band{background:var(--blue);color:#fff}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center;padding-top:40px;padding-bottom:40px}
+.hero-art{width:100%;height:auto}
+section{padding-top:64px;padding-bottom:64px}
+.soft{background:var(--soft)}
+.phones{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
+.phone{margin:0;text-align:center}
+.screen{max-width:270px;margin:0 auto;background:#fff;color:#14181f;border:9px solid #14181f;border-radius:34px;overflow:hidden;text-align:left;box-shadow:0 22px 40px -22px #14181f}
+.ph{background:var(--c);color:#fff;padding:18px 16px}.ph svg{width:100%;height:70px}.ph strong{display:block;font-size:1.25rem}.ph small{opacity:.9}
+.screen ul{list-style:none;margin:0;padding:8px 16px}.screen li{padding:11px 0;border-bottom:1px solid #e4e7ef;font-size:.95rem}
+.acts{display:flex;gap:8px;padding:10px 14px 18px}.acts span{flex:1;text-align:center;border-radius:999px;padding:7px 0;font-size:.85rem;font-weight:700;color:#fff;background:var(--c)}.acts span+span{background:var(--go)}
+figcaption{margin-top:14px;font-weight:700}
+.services{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.services li{display:flex;gap:18px;padding:24px 0;border-top:2px solid var(--line)}
+.ic{width:48px;height:48px;flex:none;color:var(--blue)}
+@media (prefers-color-scheme:dark){.ic{color:var(--sun)}}
+.steps{list-style:none;counter-reset:s;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:14px}
+.steps li::before{content:counter(s);font-size:2.6rem;font-weight:850;line-height:1}
+.steps b{display:block;margin:6px 0}
+.faq{display:grid;grid-template-columns:1fr 1.6fr;gap:32px}
+details{border-bottom:2px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:700}
+.cta p{color:#dfe5ff}.cta .num{display:inline-block;background:var(--go);color:#fff;border-radius:999px;padding:13px 24px;font-weight:700}
+.privacy{font-size:.95rem;color:var(--mute)}.privacy h2{font-size:1.4rem;color:var(--ink)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;padding-top:24px;padding-bottom:40px}footer a{color:inherit}
+@media (max-width:760px){.hero,.faq,.services,.phones{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding-top:28px}section{padding-top:48px;padding-bottom:48px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header>
-<p class="mute" style="padding-top:16px"><b>PK Technologies</b> · Draft for review</p>
-<section style="border:0">
-<h1>A website for your shop.</h1>
+<div class="note">Draft preview. Our contact number is coming soon.</div>
+<header class="band">
+<nav class="wrap"><span class="logo"><b>PK</b> Technologies</span><a class="btn small" href="#contact">Message us</a></nav>
+<div class="wrap hero">
+<div><h1>A website for your shop.</h1>
 <p>We make a simple website for your business and write the words for you. You do not need to know anything about computers.</p>
-<p><a class="btn" href="#contact">Message us</a></p>
-</section>
+<p><a class="btn" href="#contact">Message us</a></p></div>
+<svg class="hero-art" viewBox="0 0 600 470" role="img" aria-label="A shop with a painted signboard, and the same shop shown as a website on a phone">
+<circle cx="500" cy="70" r="42" fill="#f2a900"/>
+<rect x="60" y="80" width="400" height="330" rx="6" fill="#fbe3cf"/>
+<rect x="80" y="96" width="360" height="54" rx="4" fill="#c8362d"/>
+<text x="260" y="132" text-anchor="middle" font-size="28" font-weight="800" fill="#fff">YOUR SHOP</text>
+<rect x="90" y="196" width="340" height="214" fill="#2a2f45"/>
+<g fill="#f7c65b"><rect x="110" y="240" width="34" height="48" rx="4"/><rect x="156" y="256" width="44" height="32" rx="4"/><rect x="212" y="232" width="30" height="56" rx="15"/></g>
+<g fill="#7fd1c1"><rect x="112" y="310" width="52" height="34" rx="4"/><rect x="176" y="302" width="30" height="42" rx="4"/><rect x="218" y="318" width="44" height="26" rx="4"/></g>
+<path d="M104 290h170M104 346h170" stroke="#fff" stroke-width="4"/>
+<circle cx="340" cy="262" r="24" fill="#c98a62"/><path d="M314 262a26 26 0 0 1 52-4c-14 2-30-2-38-12-2 8-6 13-14 16Z" fill="#14181f"/>
+<path d="M300 352c0-40 18-60 40-60s40 20 40 60Z" fill="#12805c"/>
+<rect x="90" y="350" width="340" height="60" fill="#8a4b2f"/><rect x="82" y="342" width="356" height="14" rx="4" fill="#b96b3f"/>
+<path d="M60 150h50l-8 46a25 20 0 0 1-50 0l14-46Z" fill="#f2a900"/><path d="M110 150h50l-4 46a25 20 0 0 1-50 0l10-46Z" fill="#fff"/><path d="M160 150h50l-2 46a25 20 0 0 1-50 0l8-46Z" fill="#f2a900"/><path d="M210 150h50l2 46a25 20 0 0 1-50 0l4-46Z" fill="#fff"/><path d="M260 150h50l4 46a25 20 0 0 1-50 0l2-46Z" fill="#f2a900"/><path d="M310 150h50l8 46a25 20 0 0 1-50 0l-2-46Z" fill="#fff"/><path d="M360 150h50l10 46a25 20 0 0 1-50 0l-4-46Z" fill="#f2a900"/><path d="M410 150h50l14 46a25 20 0 0 1-50 0l-8-46Z" fill="#fff"/>
+<rect x="30" y="410" width="540" height="12" rx="6" fill="#14181f" opacity=".18"/>
+<g transform="translate(408 168) rotate(5)"><rect width="156" height="270" rx="26" fill="#14181f"/><rect x="9" y="10" width="138" height="250" rx="18" fill="#fff"/>
+<rect x="9" y="10" width="138" height="86" rx="18" fill="#c8362d"/><rect x="9" y="70" width="138" height="26" fill="#c8362d"/>
+<text x="78" y="62" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">Your Shop</text>
+<g fill="#dfe4f0"><rect x="22" y="110" width="112" height="24" rx="6"/><rect x="22" y="142" width="112" height="24" rx="6"/><rect x="22" y="174" width="112" height="24" rx="6"/></g>
+<rect x="22" y="216" width="52" height="28" rx="14" fill="#17308f"/><rect x="82" y="216" width="52" height="28" rx="14" fill="#12805c"/>
+<g font-size="9" font-weight="700" fill="#fff" text-anchor="middle"><text x="48" y="234">Call</text><text x="108" y="234">WhatsApp</text></g></g>
+</svg>
+</div>
 </header>
 <main>
-<style>.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.card h3{margin:0 0 4px;font-size:1.1rem}</style>
-<section>
+<section class="soft"><div class="wrap">
+<h2>See what yours could look like</h2>
+<p>These are sample designs, not real businesses. Yours will have your own name, photos and prices.</p>
+<div class="phones"><figure class="phone" style="--c:#a8246a"><div class="screen">
+<div class="ph"><svg viewBox="0 0 120 60" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="42" cy="42" r="8"/><circle cx="66" cy="42" r="8"/><path d="M48 36 74 8M60 36 34 8"/><path d="M88 14v28M94 14v28M88 20h6M88 28h6M88 36h6"/></svg><strong>Your Salon</strong><small>Open today, 10 to 8</small></div>
+<ul><li><span>Haircut</span></li><li><span>Facial</span></li><li><span>Bridal makeup</span></li></ul><div class="acts"><span>Call</span><span>WhatsApp</span></div></div>
+<figcaption>Salon</figcaption></figure><figure class="phone" style="--c:#17308f"><div class="screen">
+<div class="ph"><svg viewBox="0 0 120 60" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="44" y="6" width="30" height="50" rx="6"/><path d="M54 48h10"/><path d="M80 44 100 24a9 9 0 0 0-11-11l6 6-7 7-6-6a9 9 0 0 0 11 11"/></svg><strong>Your Repair Shop</strong><small>Phones and small appliances</small></div>
+<ul><li><span>Screen change</span></li><li><span>Battery change</span></li><li><span>Home visit</span></li></ul><div class="acts"><span>Call</span><span>WhatsApp</span></div></div>
+<figcaption>Repair shop</figcaption></figure><figure class="phone" style="--c:#0f6e55"><div class="screen">
+<div class="ph"><svg viewBox="0 0 120 60" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 16C50 8 34 8 24 12v36c10-4 26-4 36 4 10-8 26-8 36-4V12c-10-4-26-4-36 4Zm0 0v36"/></svg><strong>Your Classes</strong><small>Classes 6 to 10</small></div>
+<ul><li><span>Maths</span></li><li><span>Science</span></li><li><span>New batch timings</span></li></ul><div class="acts"><span>Call</span><span>WhatsApp</span></div></div>
+<figcaption>Coaching class</figcaption></figure></div>
+</div></section>
+<section class="wrap">
 <h2>What you get</h2>
-<div class="grid">
-<div class="card"><h3>A page about your business</h3><p>What you sell, your timings, your address and photos.</p></div>
-<div class="card"><h3>One tap to reach you</h3><p>Customers can call or WhatsApp you from their phone.</p></div>
-<div class="card"><h3>Words written for you</h3><p>You tell us about your work. We write it in plain language.</p></div>
-<div class="card"><h3>Help with changes</h3><p>New price or new timing? Send us a message. We will tell you about any charge first.</p></div>
-</div>
+<ul class="services"><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20 12 8h24l4 12M8 20v20h32V20M8 20h32M20 40V28h8v12"/></svg><div><h3>A page about your business</h3><p>What you sell, your timings, your address and photos.</p></div></li><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="4" width="22" height="40" rx="5"/><path d="M20 37h8M19 18l5 5 8-9"/></svg><div><h3>One tap to reach you</h3><p>Customers can call or WhatsApp you from their phone.</p></div></li><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38l3-10L32 9l7 7-19 19-10 3Zm18-25 7 7M8 44h32"/></svg><div><h3>Words written for you</h3><p>You tell us about your work. We write it in plain language.</p></div></li><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M39 20a16 16 0 0 0-29-4M9 28a16 16 0 0 0 29 4M10 7v10h10M38 41V31H28"/></svg><div><h3>Help with changes</h3><p>New price or new timing? Send us a message. We will tell you about any charge first.</p></div></li></ul>
 </section>
-<section>
+<section class="soft"><div class="wrap">
 <h2>How it works</h2>
-<ol>
+<ol class="steps">
 <li><b>Tell us about your business.</b> A short chat or a visit.</li>
 <li><b>Check it first.</b> We show it to you before it goes online.</li>
 <li><b>Ask for changes.</b> Tell us what is wrong, and we correct it.</li>
 <li><b>Put it online.</b> Send your website link to customers.</li>
 </ol>
-</section>
-<section>
-<style>details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-bottom:8px}summary{cursor:pointer;font-weight:600}</style>
+</div></section>
+<section class="wrap faq">
 <h2>Common questions</h2>
+<div>
 <details><summary>What does it cost?</summary><p>We will tell you the price before any work starts.</p></details>
 <details><summary>I only have a phone. Is that enough?</summary><p>Yes. You can send details and photos from your phone.</p></details>
 <details><summary>Who checks the information?</summary><p>You do. Nothing goes live until you approve it.</p></details>
+</div>
 </section>
-<section id="contact">
+<section id="contact" class="band cta"><div class="wrap">
 <h2>Message us</h2>
-<p>[WhatsApp number to be added]</p>
-<p class="mute">If you message us, we use your number and message only to reply about your enquiry. No promotions unless you ask for them.</p>
-</section>
-<section id="privacy">
+<p><span class="num">[WhatsApp number to be added]</span></p>
+<p>If you message us, we use your number and message only to reply about your enquiry. No promotions unless you ask for them.</p>
+</div></section>
+<section id="privacy" class="wrap privacy">
 <h2>Privacy</h2>
 <p>PK Technologies (business registration pending) runs this page. Contact for privacy requests: [to be added].</p>
 <p>This page has no forms, analytics or advertising cookies. GitHub, which hosts it, logs visitors' IP addresses for security.</p>
@@ -66,6 +131,6 @@ p{margin:.5em 0}.mute{color:var(--mute)}
 <p>How long we keep chats: [to be added]. To see, correct or delete your details, or to complain, use the privacy contact above.</p>
 </section>
 </main>
-<footer><p class="mute">© PK Technologies · <a href="#privacy" style="color:inherit">Privacy</a> · Business registration pending</p></footer>
+<footer class="wrap">© PK Technologies. <a href="#privacy">Privacy</a>. Business registration pending.</footer>
 </body>
 </html>
