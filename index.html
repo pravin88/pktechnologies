@@ -1,65 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ta">
 <head>
 <meta charset="utf-8">
-<title>PK Technologies</title>
-<meta name="claude:search" content="Draft one-page website for PK Technologies, offering simple websites and content to small business owners. Illustrated shopfront, sample phone designs, services, steps and common questions.">
+<title>Sandhai Studio</title>
+<meta name="description" content="Sandhai Studio, a brand of PK Technologies: online stores, websites, search, ads, social pages and logos for small businesses in India.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{--bg:#fff;--soft:#eef2fc;--ink:#14181f;--mute:#4d5566;--blue:#17308f;--sun:#f2a900;--go:#12805c;--line:#d8deed}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1320;--soft:#171d30;--ink:#f1f3f9;--mute:#b4bbce;--line:#2b3450}}
+:root{--bg:#fff;--soft:#f0f3fd;--ink:#14181f;--mute:#4d5566;--blue:#17308f;--sun:#f2a900;--go:#0f7a58;--line:#d8deed;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1320;--soft:#161c2f;--ink:#f1f3f9;--mute:#b4bbce;--line:#2b3450;--card:#1b2238}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,"Noto Sans","Noto Sans Devanagari",sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding-left:20px;padding-right:20px}
-h1,h2,h3{line-height:1.15;margin:0 0 .4em;text-wrap:balance}
-h1{font-size:clamp(2.5rem,7vw,4.4rem);font-weight:850;letter-spacing:-.025em}
-h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;letter-spacing:-.015em}
-h3{font-size:1.2rem}p{margin:.5em 0;max-width:62ch}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,"Noto Sans",sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{line-height:1.1;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.4vw,4.5rem);font-weight:850;letter-spacing:-.028em}
+h2{font-size:clamp(1.9rem,4.2vw,2.8rem);font-weight:850;letter-spacing:-.018em}
+h3{font-size:1.25rem}p{margin:.5em 0;max-width:60ch}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .note{background:var(--sun);color:#14181f;text-align:center;font-size:.9rem;padding:6px 12px}
-nav{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
-.logo{display:flex;gap:6px;align-items:center;font-weight:800}
-.logo b{background:var(--blue);color:#fff;border-radius:8px;padding:2px 9px}
-.btn{display:inline-block;background:var(--go);color:#fff;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700}
-.btn.small{padding:7px 16px;font-size:.95rem}
-.band{background:var(--blue);color:#fff}
-.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center;padding-top:40px;padding-bottom:40px}
-.hero-art{width:100%;height:auto}
-section{padding-top:64px;padding-bottom:64px}
-.soft{background:var(--soft)}
+.band{background:#17308f;color:#fff}
+nav{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:16px}
+.logo{display:flex;gap:8px;align-items:center;font-weight:800}
+.logo b{background:#fff;color:#17308f;border-radius:8px;padding:2px 9px}
+.links{display:flex;gap:24px;align-items:center}.links a{color:#fff;text-decoration:none;font-weight:600}
+.btn{display:inline-block;background:var(--go);color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700}
+.links a.btn{padding:8px 18px;font-size:.95rem}
+.more{display:inline-block;margin-left:18px;color:#fff;font-weight:700}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;padding-top:36px;padding-bottom:56px}
+.lead{font-size:1.2rem;color:#e3e8ff}.offer{background:#f2a900;color:#14181f;border-radius:12px;padding:10px 16px;font-size:1rem}
+.stage{position:relative}.hero-art{width:100%;height:auto;display:block}
+.ping{position:absolute;background:#fff;color:#14181f;border-radius:14px;padding:10px 14px;font-size:.85rem;line-height:1.35;box-shadow:0 16px 30px -14px #000a;animation:in .5s ease-out both}
+.ping b{display:block}.p1{left:-6px;top:4%;animation-delay:.3s}.p2{right:0;top:20%;animation-delay:.9s}.p3{left:0;bottom:2%;animation-delay:1.5s}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
+.strip{background:var(--sun);color:#14181f}
+.strip ol{list-style:none;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;padding-top:26px;padding-bottom:26px}
+.strip b{display:block;font-size:1.5rem;font-weight:850;line-height:1.2}.strip span{display:block;margin-top:4px;line-height:1.45}
+section{padding-top:72px;padding-bottom:72px}.soft{background:var(--soft)}
+.services{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.services li{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--k);border-radius:14px;padding:24px}
+.services p{color:var(--mute);margin:0}
+.ic{width:52px;height:52px;color:#fff;background:var(--k);border-radius:14px;padding:9px;margin-bottom:14px}
+.kit{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.card{margin:0;background:#fff;color:#14181f;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px;min-height:310px;box-shadow:0 18px 40px -26px #14181f;border:1px solid #e1e5f0}
+.card figcaption{margin-top:auto;font-weight:800;border-top:1px solid #e4e7ef;padding-top:10px}
+.logo-card{align-items:center;text-align:center}.logo-card .mark{width:110px;height:110px;margin-top:12px}.logo-card strong{font:800 1.3rem/1.2 Georgia,serif}.logo-card figcaption{align-self:stretch}
+.sw{display:flex;gap:8px}.sw i{width:26px;height:26px;border-radius:50%}
+.search{border:2px solid #d8deed;border-radius:999px;padding:6px 14px;font-size:.9rem}
+.result,.ig{display:flex;gap:10px;align-items:center;font-size:.9rem}.result .mark,.ig .mark{width:44px;height:44px;flex:none}.result span{display:block;color:#4d5566;font-size:.82rem}
+.ghost{height:30px;background:#eef1f8;border-radius:8px}.ghost.short{width:70%}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.grid9 i{aspect-ratio:1;border-radius:8px;background:radial-gradient(circle,#f2a900 0 34%,#c8362d 36% 100%)}.grid9 i:nth-child(even){background:radial-gradient(circle,#fff3d6 0 30%,#17308f 32% 100%)}.grid9 i:nth-child(3n){background:radial-gradient(circle,#b5651d 0 36%,#fbe3cf 38% 100%)}
+.shop{list-style:none;margin:0;padding:0;font-size:.86rem}.shop li{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #e4e7ef}.shop i{width:30px;height:30px;border-radius:8px;flex:none}.shop b{margin-left:auto;color:#0f7a58}
+.pay{background:#0f7a58;color:#fff;text-align:center;border-radius:999px;padding:8px;font-weight:700;font-size:.9rem}
 .phones{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px}
 .phone{margin:0;text-align:center}
 .screen{max-width:270px;margin:0 auto;background:#fff;color:#14181f;border:9px solid #14181f;border-radius:34px;overflow:hidden;text-align:left;box-shadow:0 22px 40px -22px #14181f}
 .ph{background:var(--c);color:#fff;padding:18px 16px}.ph svg{width:100%;height:70px}.ph strong{display:block;font-size:1.25rem}.ph small{opacity:.9}
 .screen ul{list-style:none;margin:0;padding:8px 16px}.screen li{padding:11px 0;border-bottom:1px solid #e4e7ef;font-size:.95rem}
-.acts{display:flex;gap:8px;padding:10px 14px 18px}.acts span{flex:1;text-align:center;border-radius:999px;padding:7px 0;font-size:.85rem;font-weight:700;color:#fff;background:var(--c)}.acts span+span{background:var(--go)}
-figcaption{margin-top:14px;font-weight:700}
-.services{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
-.services li{display:flex;gap:18px;padding:24px 0;border-top:2px solid var(--line)}
-.ic{width:48px;height:48px;flex:none;color:var(--blue)}
-@media (prefers-color-scheme:dark){.ic{color:var(--sun)}}
+.acts{display:flex;gap:8px;padding:10px 14px 18px}.acts span{flex:1;text-align:center;border-radius:999px;padding:7px 0;font-size:.85rem;font-weight:700;color:#fff;background:var(--c)}.acts span+span{background:#0f7a58}
+.phone figcaption{margin-top:14px;font-weight:700}
 .steps{list-style:none;counter-reset:s;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:14px}
-.steps li::before{content:counter(s);font-size:2.6rem;font-weight:850;line-height:1}
-.steps b{display:block;margin:6px 0}
+.steps li::before{content:counter(s);font-size:2.6rem;font-weight:850;line-height:1}.steps b{display:block;margin:6px 0}
 .faq{display:grid;grid-template-columns:1fr 1.6fr;gap:32px}
 details{border-bottom:2px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:700}
-.cta p{color:#dfe5ff}.cta .num{display:inline-block;background:var(--go);color:#fff;border-radius:999px;padding:13px 24px;font-weight:700}
+.cta p{color:#dfe5ff}.cta .num{display:inline-block;text-decoration:none;background:var(--go);color:#fff;border-radius:999px;padding:14px 26px;font-weight:700}
 .privacy{font-size:.95rem;color:var(--mute)}.privacy h2{font-size:1.4rem;color:var(--ink)}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;padding-top:24px;padding-bottom:40px}footer a{color:inherit}
-@media (max-width:760px){.hero,.faq,.services,.phones{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero{padding-top:28px}section{padding-top:48px;padding-bottom:48px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:920px){.services{grid-template-columns:1fr 1fr}.kit{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.hero,.faq,.phones,.strip ol{grid-template-columns:1fr}.strip ol{gap:18px}.steps{grid-template-columns:1fr 1fr}section{padding-top:52px;padding-bottom:52px}.links a:not(.btn){display:none}.ping{font-size:.72rem;padding:7px 9px}}
+@media (max-width:560px){.services,.kit{grid-template-columns:1fr}.more{display:block;margin:16px 0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ping{animation:none}}
+.lang{font:600 .9rem system-ui,"Noto Sans Tamil",sans-serif;background:transparent;color:#fff;border:2px solid #fff;border-radius:999px;padding:5px 14px;cursor:pointer}
+.lang:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+html:lang(ta) body{font-size:17px;line-height:1.75}
+html:lang(ta) h1{font-size:clamp(1.75rem,3.9vw,2.9rem);line-height:1.35;letter-spacing:0;text-wrap:pretty}
+html:lang(ta) h2{font-size:clamp(1.45rem,3vw,2rem);line-height:1.35;letter-spacing:0}
+html:lang(ta) h3{line-height:1.35}
+html:lang(ta) .links{gap:14px;font-size:.9rem}
+html:lang(ta) .strip b{font-size:1.25rem}
+@media (max-width:1000px){html:lang(ta) .links a:not(.btn){display:none}}
+@media (max-width:420px){.links a.btn{display:none}}
 </style>
 </head>
 <body>
-<div class="note">Draft preview. Our contact number is coming soon.</div>
 <header class="band">
-<nav class="wrap"><span class="logo"><b>PK</b> Technologies</span><a class="btn small" href="#contact">Message us</a></nav>
+<nav class="wrap"><span class="logo"><svg class="bm" style="background:#fff;border-radius:9px;padding:2px" viewBox="0 0 96 96" width="40" height="40" aria-hidden="true"><path d="M8 10h16v20a8 8 0 0 1-16 0Z" fill="#f2a900"/><path d="M24 10h16v20a8 8 0 0 1-16 0Z" fill="#c8362d"/><path d="M40 10h16v20a8 8 0 0 1-16 0Z" fill="#f2a900"/><path d="M56 10h16v20a8 8 0 0 1-16 0Z" fill="#c8362d"/><path d="M72 10h16v20a8 8 0 0 1-16 0Z" fill="#f2a900"/><path d="M62 52c-3-6-9-8-15-8-8 0-14 4-14 10 0 14 30 8 30 22 0 7-7 11-15 11s-14-3-16-9" fill="none" stroke="#17308f" stroke-width="10" stroke-linecap="round"/></svg> Sandhai Studio</span><span class="links"><a href="#services">Services</a><a href="#samples">Samples</a><a href="#how">How it works</a><a class="btn" href="#contact">Message us</a><button type="button" class="lang">தமிழ்</button></span></nav>
 <div class="wrap hero">
-<div><h1>A website for your shop.</h1>
-<p>We make a simple website for your business and write the words for you. You do not need to know anything about computers.</p>
-<p><a class="btn" href="#contact">Message us</a></p></div>
-<svg class="hero-art" viewBox="0 0 600 470" role="img" aria-label="A shop with a painted signboard, and the same shop shown as a website on a phone">
+<div><h1>Take your shop online. Reach more customers.</h1>
+<p class="lead">Online store, website, Google search, ads, social pages and logo. One team sets it all up and looks after it, in plain language.</p>
+<p class="offer"><b>Pongal offer:</b> free website if you sign up by 15 January 2027. No setup fee and no monthly fee. Online store, ads and domain name are extra.</p>
+<p><a class="btn" href="#contact">Message us</a><a class="more" href="#services">See what we do</a></p></div>
+<div class="stage"><svg class="hero-art" viewBox="0 0 600 470" role="img" aria-label="A shop with a painted signboard, and the same shop shown as a website on a phone">
 <circle cx="500" cy="70" r="42" fill="#f2a900"/>
 <rect x="60" y="80" width="400" height="330" rx="6" fill="#fbe3cf"/>
 <rect x="80" y="96" width="360" height="54" rx="4" fill="#c8362d"/>
@@ -80,11 +110,36 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;paddin
 <rect x="22" y="216" width="52" height="28" rx="14" fill="#17308f"/><rect x="82" y="216" width="52" height="28" rx="14" fill="#12805c"/>
 <g font-size="9" font-weight="700" fill="#fff" text-anchor="middle"><text x="48" y="234">Call</text><text x="108" y="234">WhatsApp</text></g></g>
 </svg>
+<div class="ping p1" aria-hidden="true"><b>Found you on Google</b>“sweet shop near me”</div>
+<div class="ping p2" aria-hidden="true"><b>New message</b>“Are you open today?”</div>
+<div class="ping p3" aria-hidden="true"><b>New order</b>Laddu, 500 g</div>
+</div>
 </div>
 </header>
+<div class="strip"><ol class="wrap">
+<li><b>Get found</b><span>People searching nearby can see your shop, timings and photos.</span></li>
+<li><b>Get messages</b><span>Ads and social pages give people a reason to contact you.</span></li>
+<li><b>Get orders</b><span>Customers can order from their phone, even after you close.</span></li>
+</ol></div>
 <main>
-<section class="soft"><div class="wrap">
-<h2>See what yours could look like</h2>
+<section id="services" class="wrap">
+<h2>Everything you need to sell online</h2>
+<p>Start with one service or take them all.</p>
+<ul class="services"><li style="--k:#c8362d"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10h6l5 24h21l4-17H15"/><circle cx="20" cy="41" r="3"/><circle cx="35" cy="41" r="3"/></svg><h3>Online store</h3><p>Show your products with prices. Take orders and online payments.</p></li><li style="--k:#17308f"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="9" width="36" height="30" rx="4"/><path d="M6 18h36M13 27h14M13 32h9"/></svg><h3>Website</h3><p>Your timings, address, photos and a button to message you.</p></li><li style="--k:#0f6e55"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="12"/><path d="m30 30 11 11M15 21h12M21 15v12"/></svg><h3>Found on Google</h3><p>Search setup (SEO) and your Google Business Profile, so nearby people can find you.</p></li><li style="--k:#8a3ea8"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20v9h7l18 9V11L15 20H8Zm7 9 3 11h6l-2-8M39 19c3 3 3 8 0 11"/></svg><h3>Online ads</h3><p>Google, Facebook and Instagram ads with a budget you choose.</p></li><li style="--k:#b8326b"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="32" height="32" rx="10"/><circle cx="24" cy="24" r="8"/><path d="M33 15h.1"/></svg><h3>Facebook and Instagram</h3><p>We set up your pages and prepare posts about your offers and new stock.</p></li><li style="--k:#a86400"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6 42 38H6L24 6Z"/><circle cx="24" cy="29" r="5"/></svg><h3>Logo and brand</h3><p>A logo and colours for your signboard, bags, cards and pages.</p></li></ul>
+</section>
+<section id="samples" class="soft"><div class="wrap">
+<h2>One shop, everywhere your customers look</h2>
+<p>Lakshmi Sweets is a made-up shop that shows what we would build.</p>
+
+<div class="kit">
+<figure class="card logo-card"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#c8362d"/><path d="M14 38c4-20 32-20 36 0Z" fill="#f2a900"/><path d="M14 42h36" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="18" r="4" fill="#fff"/></svg><strong>Lakshmi Sweets</strong><div class="sw"><i style="background:#c8362d"></i><i style="background:#f2a900"></i><i style="background:#17308f"></i></div><figcaption>Logo and colours</figcaption></figure>
+<figure class="card"><div class="search">sweet shop near me</div><div class="result"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#c8362d"/><path d="M14 38c4-20 32-20 36 0Z" fill="#f2a900"/><path d="M14 42h36" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="18" r="4" fill="#fff"/></svg><div><b>Lakshmi Sweets</b><span>Open now. Order online.</span></div></div><div class="ghost"></div><div class="ghost short"></div><figcaption>Google search</figcaption></figure>
+<figure class="card"><div class="ig"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#c8362d"/><path d="M14 38c4-20 32-20 36 0Z" fill="#f2a900"/><path d="M14 42h36" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="18" r="4" fill="#fff"/></svg><b>lakshmi.sweets</b></div><div class="grid9"><i></i><i></i><i></i><i></i><i></i><i></i></div><figcaption>Instagram and Facebook</figcaption></figure>
+<figure class="card"><ul class="shop"><li><i style="background:#f2a900"></i>Laddu, 500 g<b>Add</b></li><li><i style="background:#e9d7b5"></i>Kaju katli, 250 g<b>Add</b></li><li><i style="background:#b5651d"></i>Mysore pak, 500 g<b>Add</b></li></ul><div class="pay">Place order</div><figcaption>Online store</figcaption></figure>
+</div>
+</div></section>
+<section class="wrap">
+<h2>Not selling products? We help service businesses too</h2>
 <p>These are sample designs, not real businesses. Yours will have your own name, photos and prices.</p>
 <div class="phones"><figure class="phone" style="--c:#a8246a"><div class="screen">
 <div class="ph"><svg viewBox="0 0 120 60" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="42" cy="42" r="8"/><circle cx="66" cy="42" r="8"/><path d="M48 36 74 8M60 36 34 8"/><path d="M88 14v28M94 14v28M88 20h6M88 28h6M88 36h6"/></svg><strong>Your Salon</strong><small>Open today, 10 to 8</small></div>
@@ -96,41 +151,57 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:.9rem;paddin
 <div class="ph"><svg viewBox="0 0 120 60" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M60 16C50 8 34 8 24 12v36c10-4 26-4 36 4 10-8 26-8 36-4V12c-10-4-26-4-36 4Zm0 0v36"/></svg><strong>Your Classes</strong><small>Classes 6 to 10</small></div>
 <ul><li><span>Maths</span></li><li><span>Science</span></li><li><span>New batch timings</span></li></ul><div class="acts"><span>Call</span><span>WhatsApp</span></div></div>
 <figcaption>Coaching class</figcaption></figure></div>
-</div></section>
-<section class="wrap">
-<h2>What you get</h2>
-<ul class="services"><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20 12 8h24l4 12M8 20v20h32V20M8 20h32M20 40V28h8v12"/></svg><div><h3>A page about your business</h3><p>What you sell, your timings, your address and photos.</p></div></li><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="4" width="22" height="40" rx="5"/><path d="M20 37h8M19 18l5 5 8-9"/></svg><div><h3>One tap to reach you</h3><p>Customers can call or WhatsApp you from their phone.</p></div></li><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38l3-10L32 9l7 7-19 19-10 3Zm18-25 7 7M8 44h32"/></svg><div><h3>Words written for you</h3><p>You tell us about your work. We write it in plain language.</p></div></li><li><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M39 20a16 16 0 0 0-29-4M9 28a16 16 0 0 0 29 4M10 7v10h10M38 41V31H28"/></svg><div><h3>Help with changes</h3><p>New price or new timing? Send us a message. We will tell you about any charge first.</p></div></li></ul>
 </section>
-<section class="soft"><div class="wrap">
+<section id="how" class="soft"><div class="wrap">
 <h2>How it works</h2>
 <ol class="steps">
-<li><b>Tell us about your business.</b> A short chat or a visit.</li>
-<li><b>Check it first.</b> We show it to you before it goes online.</li>
-<li><b>Ask for changes.</b> Tell us what is wrong, and we correct it.</li>
-<li><b>Put it online.</b> Send your website link to customers.</li>
+<li><b>Tell us about your business.</b> A short chat on WhatsApp.</li>
+<li><b>Agree the plan and price.</b> You know both before work starts.</li>
+<li><b>Check it first.</b> Nothing goes online until you approve it.</li>
+<li><b>Go live and keep improving.</b> We report what is working and adjust.</li>
 </ol>
 </div></section>
 <section class="wrap faq">
 <h2>Common questions</h2>
 <div>
-<details><summary>What does it cost?</summary><p>We will tell you the price before any work starts.</p></details>
+<details><summary>Will my sales increase?</summary><p>Nobody can honestly promise that. It depends on your products, prices, area and budget. We help more people find and contact you, and we show you the numbers.</p></details>
+<details><summary>What does it cost?</summary><p>Sign up by 15 January 2027 and your website is free, with no setup or monthly fee. We tell you the price of anything else before work starts. Money spent on ads, a domain name or payment fees is extra, and we tell you about it first.</p></details>
 <details><summary>I only have a phone. Is that enough?</summary><p>Yes. You can send details and photos from your phone.</p></details>
-<details><summary>Who checks the information?</summary><p>You do. Nothing goes live until you approve it.</p></details>
+<details><summary>Who owns my pages and accounts?</summary><p>You do. Your store, social pages and ad account are set up in your name.</p></details>
 </div>
 </section>
 <section id="contact" class="band cta"><div class="wrap">
-<h2>Message us</h2>
-<p><span class="num">[WhatsApp number to be added]</span></p>
-<p>If you message us, we use your number and message only to reply about your enquiry. No promotions unless you ask for them.</p>
+<h2>Tell us what you sell</h2>
+<p>Send us a WhatsApp message and we will suggest where to start.</p>
+<p><a class="num" href="https://wa.me/917200121339?text=I%20want%20a%20website%20for%20my%20shop">WhatsApp +91 72001 21339</a></p>
+<p>We use your number and message only to reply about your enquiry. No promotions unless you ask for them.</p>
 </div></section>
 <section id="privacy" class="wrap privacy">
 <h2>Privacy</h2>
-<p>PK Technologies (business registration pending) runs this page. Contact for privacy requests: [to be added].</p>
-<p>This page has no forms, analytics or advertising cookies. GitHub, which hosts it, logs visitors' IP addresses for security.</p>
+<p>Sandhai Studio is a brand of PK Technologies (business registration pending), which runs this page. Contact for privacy requests: pravin88.kumar@gmail.com.</p>
+<p>This page has no forms, analytics or advertising cookies. Your language choice is saved in your browser. The company that hosts it may log visitors' IP addresses for security.</p>
 <p>If you message us on WhatsApp, we receive your number, profile name and message. We use them only to answer you. WhatsApp handles data under its own policy.</p>
-<p>How long we keep chats: [to be added]. To see, correct or delete your details, or to complain, use the privacy contact above.</p>
+<p>If you do not become a customer, we delete the chat after 6 months. To see, correct or delete your details, or to complain, write to the address above.</p>
 </section>
 </main>
-<footer class="wrap">© PK Technologies. <a href="#privacy">Privacy</a>. Business registration pending.</footer>
+<footer class="wrap">© Sandhai Studio, a brand of PK Technologies. <a href="#privacy">Privacy</a>. Business registration pending.</footer>
+<script>
+(function(){
+const TA={"Services": "சேவைகள்", "Samples": "மாதிரிகள்", "How it works": "எப்படி செயல்படுகிறது", "Message us": "மெசேஜ் அனுப்புங்கள்", "Take your shop online. Reach more customers.": "உங்கள் கடையை ஆன்லைனுக்குக் கொண்டு வாருங்கள். அதிக வாடிக்கையாளர்களைச் சென்றடையுங்கள்.", "Online store, website, Google search, ads, social pages and logo. One team sets it all up and looks after it, in plain language.": "ஆன்லைன் கடை, இணையதளம், Google தேடல், விளம்பரங்கள், சமூக ஊடகப் பக்கங்கள், லோகோ. எல்லாவற்றையும் ஒரே குழு அமைத்துப் பராமரிக்கும். எளிய மொழியில் பேசுவோம்.", "Pongal offer:": "பொங்கல் சலுகை:", "free website if you sign up by 15 January 2027. No setup fee and no monthly fee. Online store, ads and domain name are extra.": "15 ஜனவரி 2027-க்குள் பதிவு செய்தால் இணையதளம் இலவசம். அமைப்புக் கட்டணமும் இல்லை, மாதக் கட்டணமும் இல்லை. ஆன்லைன் கடை, விளம்பரங்கள், டொமைன் பெயர் ஆகியவற்றுக்குத் தனிக் கட்டணம்.", "See what we do": "எங்கள் சேவைகளைப் பாருங்கள்", "YOUR SHOP": "உங்கள் கடை", "Your Shop": "உங்கள் கடை", "Call": "அழைக்க", "Found you on Google": "Google-இல் உங்களைக் கண்டுபிடித்தார்கள்", "“sweet shop near me”": "“அருகில் உள்ள ஸ்வீட் கடை”", "New message": "புதிய மெசேஜ்", "“Are you open today?”": "“இன்று கடை திறந்திருக்கிறதா?”", "New order": "புதிய ஆர்டர்", "Laddu, 500 g": "லட்டு, 500 கிராம்", "Get found": "வாடிக்கையாளர் கண்ணில் படுங்கள்", "People searching nearby can see your shop, timings and photos.": "அருகில் தேடுபவர்கள் உங்கள் கடை, நேரம், படங்களைப் பார்க்கலாம்.", "Get messages": "மெசேஜ்கள் பெறுங்கள்", "Ads and social pages give people a reason to contact you.": "விளம்பரங்களும் சமூக ஊடகப் பக்கங்களும் மக்கள் உங்களைத் தொடர்புகொள்ளக் காரணம் தரும்.", "Get orders": "ஆர்டர்கள் பெறுங்கள்", "Customers can order from their phone, even after you close.": "கடை மூடிய பிறகும் வாடிக்கையாளர்கள் போனிலிருந்தே ஆர்டர் செய்யலாம்.", "Everything you need to sell online": "ஆன்லைனில் விற்கத் தேவையான அனைத்தும்", "Start with one service or take them all.": "ஒரு சேவையில் தொடங்கலாம், அல்லது எல்லாவற்றையும் எடுத்துக்கொள்ளலாம்.", "Online store": "ஆன்லைன் கடை", "Show your products with prices. Take orders and online payments.": "உங்கள் பொருட்களை விலையுடன் காட்டுங்கள். ஆர்டர்களைப் பெறுங்கள், ஆன்லைனிலேயே பணம் வாங்குங்கள்.", "Website": "இணையதளம்", "Your timings, address, photos and a button to message you.": "உங்கள் கடை நேரம், முகவரி, படங்கள், மெசேஜ் அனுப்ப ஒரு பட்டன்.", "Found on Google": "Google-இல் உங்கள் கடை தெரியும்", "Search setup (SEO) and your Google Business Profile, so nearby people can find you.": "தேடல் அமைப்பு (SEO) மற்றும் Google Business Profile. அருகில் உள்ளவர்கள் உங்களைக் கண்டுபிடிக்கலாம்.", "Online ads": "ஆன்லைன் விளம்பரங்கள்", "Google, Facebook and Instagram ads with a budget you choose.": "நீங்கள் தேர்வு செய்யும் பட்ஜெட்டில் Google, Facebook, Instagram விளம்பரங்கள்.", "Facebook and Instagram": "Facebook மற்றும் Instagram", "We set up your pages and prepare posts about your offers and new stock.": "உங்கள் பக்கங்களை அமைத்து, சலுகைகள் மற்றும் புதிய சரக்கு பற்றிய பதிவுகளைத் தயாரிப்போம்.", "Logo and brand": "லோகோ மற்றும் பிராண்ட்", "A logo and colours for your signboard, bags, cards and pages.": "உங்கள் பெயர்ப்பலகை, பைகள், கார்டுகள், பக்கங்களுக்கு லோகோவும் நிறங்களும்.", "One shop, everywhere your customers look": "ஒரு கடை, வாடிக்கையாளர்கள் பார்க்கும் எல்லா இடங்களிலும்", "Lakshmi Sweets is a made-up shop that shows what we would build.": "லட்சுமி ஸ்வீட்ஸ் ஒரு கற்பனைக் கடை. நாங்கள் என்ன உருவாக்குவோம் என்பதைக் காட்டுகிறது.", "Lakshmi Sweets": "லட்சுமி ஸ்வீட்ஸ்", "Logo and colours": "லோகோ மற்றும் நிறங்கள்", "sweet shop near me": "அருகில் உள்ள ஸ்வீட் கடை", "Open now. Order online.": "இப்போது திறந்துள்ளது. ஆன்லைனில் ஆர்டர் செய்யுங்கள்.", "Google search": "Google தேடல்", "Instagram and Facebook": "Instagram மற்றும் Facebook", "Add": "சேர்க்க", "Kaju katli, 250 g": "காஜு கத்லி, 250 கிராம்", "Mysore pak, 500 g": "மைசூர் பாக், 500 கிராம்", "Place order": "ஆர்டர் செய்ய", "Not selling products? We help service businesses too": "பொருட்கள் விற்பதில்லையா? சேவைத் தொழில்களுக்கும் உதவுகிறோம்", "These are sample designs, not real businesses. Yours will have your own name, photos and prices.": "இவை மாதிரி வடிவமைப்புகள், உண்மையான கடைகள் அல்ல. உங்களுடையதில் உங்கள் பெயர், படங்கள், விலைகள் இருக்கும்.", "Your Salon": "உங்கள் சலூன்", "Open today, 10 to 8": "இன்று திறந்துள்ளது, 10 முதல் 8 வரை", "Haircut": "முடி வெட்டுதல்", "Facial": "ஃபேஷியல்", "Bridal makeup": "மணப்பெண் அலங்காரம்", "Salon": "சலூன்", "Your Repair Shop": "உங்கள் ரிப்பேர் கடை", "Phones and small appliances": "போன்கள் மற்றும் சிறிய மின்சாதனங்கள்", "Screen change": "ஸ்கிரீன் மாற்றம்", "Battery change": "பேட்டரி மாற்றம்", "Home visit": "வீட்டிற்கு வந்து சேவை", "Repair shop": "ரிப்பேர் கடை", "Your Classes": "உங்கள் வகுப்புகள்", "Classes 6 to 10": "6 முதல் 10ஆம் வகுப்பு வரை", "Maths": "கணிதம்", "Science": "அறிவியல்", "New batch timings": "புதிய பேட்ச் நேரங்கள்", "Coaching class": "டியூஷன் வகுப்பு", "Tell us about your business.": "உங்கள் தொழிலைப் பற்றிச் சொல்லுங்கள்.", "A short chat on WhatsApp.": "WhatsApp-இல் ஒரு சிறு உரையாடல்.", "Agree the plan and price.": "திட்டத்தையும் விலையையும் பேசி முடிவு செய்வோம்.", "You know both before work starts.": "வேலை தொடங்கும் முன்பே இரண்டும் உங்களுக்குத் தெரியும்.", "Check it first.": "முதலில் சரிபாருங்கள்.", "Nothing goes online until you approve it.": "நீங்கள் ஒப்புதல் தரும் வரை எதுவும் ஆன்லைனில் வராது.", "Go live and keep improving.": "ஆன்லைனில் வெளியிட்டு, தொடர்ந்து மேம்படுத்துவோம்.", "We report what is working and adjust.": "எது பலன் தருகிறது என்று தெரிவித்து, தேவையான மாற்றம் செய்வோம்.", "Common questions": "அடிக்கடி கேட்கப்படும் கேள்விகள்", "Will my sales increase?": "என் விற்பனை அதிகரிக்குமா?", "Nobody can honestly promise that. It depends on your products, prices, area and budget. We help more people find and contact you, and we show you the numbers.": "அதை யாரும் நேர்மையாக உறுதியளிக்க முடியாது. அது உங்கள் பொருட்கள், விலை, பகுதி, பட்ஜெட்டைப் பொறுத்தது. அதிகமானோர் உங்களைக் கண்டுபிடித்துத் தொடர்புகொள்ள உதவுவோம், எத்தனை பேர் என்பதையும் காட்டுவோம்.", "What does it cost?": "கட்டணம் எவ்வளவு?", "Sign up by 15 January 2027 and your website is free, with no setup or monthly fee. We tell you the price of anything else before work starts. Money spent on ads, a domain name or payment fees is extra, and we tell you about it first.": "15 ஜனவரி 2027-க்குள் பதிவு செய்தால் உங்கள் இணையதளம் இலவசம், அமைப்புக் கட்டணமோ மாதக் கட்டணமோ இல்லை. மற்ற எதற்கும் வேலை தொடங்கும் முன் விலையைச் சொல்வோம். விளம்பரச் செலவு, டொமைன் பெயர், பணப் பரிவர்த்தனைக் கட்டணம் தனி. அவற்றையும் முன்கூட்டியே தெரிவிப்போம்.", "I only have a phone. Is that enough?": "என்னிடம் போன் மட்டுமே உள்ளது. அது போதுமா?", "Yes. You can send details and photos from your phone.": "ஆம். விவரங்களையும் படங்களையும் போனிலிருந்தே அனுப்பலாம்.", "Who owns my pages and accounts?": "என் பக்கங்களும் கணக்குகளும் யாருடையவை?", "You do. Your store, social pages and ad account are set up in your name.": "உங்களுடையவை. உங்கள் கடை, சமூக ஊடகப் பக்கங்கள், விளம்பரக் கணக்கு எல்லாம் உங்கள் பெயரில் அமைக்கப்படும்.", "Tell us what you sell": "நீங்கள் என்ன விற்கிறீர்கள் என்று சொல்லுங்கள்", "Send us a WhatsApp message and we will suggest where to start.": "WhatsApp-இல் ஒரு மெசேஜ் அனுப்புங்கள். எங்கிருந்து தொடங்கலாம் என்று சொல்கிறோம்.", "We use your number and message only to reply about your enquiry. No promotions unless you ask for them.": "உங்கள் எண்ணையும் மெசேஜையும் உங்கள் விசாரணைக்குப் பதில் அளிக்க மட்டுமே பயன்படுத்துவோம். நீங்கள் கேட்காமல் விளம்பரச் செய்திகள் அனுப்ப மாட்டோம்.", "Privacy": "தனியுரிமை", "Sandhai Studio is a brand of PK Technologies (business registration pending), which runs this page. Contact for privacy requests: pravin88.kumar@gmail.com.": "Sandhai Studio என்பது PK Technologies (தொழில் பதிவு நிலுவையில் உள்ளது) நிறுவனத்தின் பிராண்ட். அந்நிறுவனமே இந்தப் பக்கத்தை நடத்துகிறது. தனியுரிமைக் கோரிக்கைகளுக்குத் தொடர்பு: pravin88.kumar@gmail.com.", "This page has no forms, analytics or advertising cookies. Your language choice is saved in your browser. The company that hosts it may log visitors' IP addresses for security.": "இந்தப் பக்கத்தில் படிவங்கள், பகுப்பாய்வுக் கருவிகள், விளம்பரக் குக்கீகள் இல்லை. உங்கள் மொழித் தேர்வு உங்கள் உலாவியிலேயே சேமிக்கப்படும். இதை ஹோஸ்ட் செய்யும் நிறுவனம் பாதுகாப்புக்காகப் பார்வையாளர்களின் IP முகவரியைப் பதிவு செய்யலாம்.", "If you message us on WhatsApp, we receive your number, profile name and message. We use them only to answer you. WhatsApp handles data under its own policy.": "நீங்கள் WhatsApp-இல் மெசேஜ் அனுப்பினால், உங்கள் எண், ப்ரொஃபைல் பெயர், செய்தி எங்களுக்குக் கிடைக்கும். உங்களுக்குப் பதில் அளிக்க மட்டுமே அவற்றைப் பயன்படுத்துவோம். WhatsApp தன் சொந்தக் கொள்கையின்படி தரவைக் கையாள்கிறது.", "If you do not become a customer, we delete the chat after 6 months. To see, correct or delete your details, or to complain, write to the address above.": "நீங்கள் வாடிக்கையாளர் ஆகவில்லை என்றால், 6 மாதங்களுக்குப் பிறகு உரையாடலை நீக்குவோம். உங்கள் விவரங்களைப் பார்க்க, திருத்த, நீக்க அல்லது புகார் அளிக்க மேலே உள்ள முகவரிக்கு எழுதுங்கள்.", "© Sandhai Studio, a brand of PK Technologies.": "© Sandhai Studio, PK Technologies நிறுவனத்தின் பிராண்ட்.", ". Business registration pending.": ". தொழில் பதிவு நிலுவையில் உள்ளது."};
+const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){if(n.parentNode.closest('script,style,.lang'))continue;const k=n.nodeValue.trim().replace(/\s+/g,' ');if(TA[k])nodes.push([n,n.nodeValue,n.nodeValue.replace(n.nodeValue.trim(),()=>TA[k])])}
+const btn=document.querySelector('.lang'),art=document.querySelector('.hero-art'),wa=document.querySelector('a.num'),enAlt=art.getAttribute('aria-label');
+function set(l){
+ const ta=l==='ta';document.documentElement.lang=l;
+ nodes.forEach(x=>x[0].nodeValue=ta?x[2]:x[1]);
+ art.setAttribute('aria-label',ta?'பெயர்ப்பலகை உள்ள ஒரு கடையும், அதே கடை போனில் இணையதளமாகவும்':enAlt);
+ wa.href='https://wa.me/917200121339?text='+encodeURIComponent(ta?'என் கடைக்கு ஒரு இணையதளம் வேண்டும்':'I want a website for my shop');
+ btn.textContent=ta?'English':'தமிழ்';btn.lang=ta?'en':'ta';
+}
+let l='ta';try{l=localStorage.getItem('lang')==='en'?'en':'ta'}catch(e){}
+set(l);
+btn.addEventListener('click',()=>{l=l==='ta'?'en':'ta';set(l);try{localStorage.setItem('lang',l)}catch(e){}});
+})();
+</script>
 </body>
 </html>
